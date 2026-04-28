@@ -1,0 +1,29 @@
+# ── Data files ────────────────────────────────────────────
+data/raw/          
+data/processed/    
+*.csv
+*.xlsx
+*.parquet
+
+# ── Environment & credentials ─────────────────────────────
+.env
+*.env
+
+# ── Python ────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# ── Logs ──────────────────────────────────────────────────
+logs/
+*.log
+
+# ── OS files ──────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+
+# ── IDE ───────────────────────────────────────────────────
+.vscode/
+.idea/
